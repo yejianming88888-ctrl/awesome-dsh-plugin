@@ -1,0 +1,6 @@
+url: https://github.com/yejianming88888-ctrl/dsh-samrt-subagent
+name: yejianming88888-ctrl/dsh-samrt-subagent
+category: workflow
+description:
+  en: Intelligent sub-agent orchestration for DeepSeek Harness, with model discovery, routing, planning, and parallel delegation.
+  zh: 面向 DeepSeek Harness 的智能子 Agent 编排插件，支持模型发现、智能路由、可指定任何1个或多个agent做任务规划和并行委派。
